@@ -1,0 +1,29 @@
+docs/USAGE.md
+  s_dd4b33914b1a43::t_460baed652589d 111
+pyproject.toml
+  s_dd4b33914b1a43::t_460baed652589d 6-19
+docs/INSTALL.md
+  s_dd4b33914b1a43::t_460baed652589d 31
+AGENTS.md
+  s_dd4b33914b1a43::t_460baed652589d 3-7
+README.md
+  s_dd4b33914b1a43::t_460baed652589d 1-27
+swing_tester/__init__.py
+  s_dd4b33914b1a43::t_460baed652589d 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "4ba6a5b8512948421440e73549a8b2083ac7b3fb",
+  "prompts": {},
+  "sessions": {
+    "s_dd4b33914b1a43": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "e38964a8-0b28-4a33-9186-9f0a6229e81e",
+        "model": "gpt-5.3-codex"
+      },
+      "human_author": "dc995 <dc995@hotmail.com>"
+    }
+  }
+}
