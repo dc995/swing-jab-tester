@@ -1,0 +1,19 @@
+.github/workflows/ci.yml
+  s_dd4b33914b1a43::t_f658817e396cf4 1-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.7",
+  "base_commit_sha": "45f2d541c93605ee5c9cea1b335c1b73ca91cdc0",
+  "prompts": {},
+  "sessions": {
+    "s_dd4b33914b1a43": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "e38964a8-0b28-4a33-9186-9f0a6229e81e",
+        "model": "gpt-5.3-codex"
+      },
+      "human_author": "dc995 <dc995@hotmail.com>"
+    }
+  }
+}
