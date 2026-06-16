@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swing-jab-tester"
+version = "0.1.0"
+description = "Read and drive Java Swing/AWT desktop apps through the Java Access Bridge — for agent-driven UI tests."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "dc995" }]
+keywords = ["swing", "java-access-bridge", "jab", "ui-testing", "accessibility", "pyjab"]
+
+# pyjab is Windows-only and GPLv2 — see requirements.txt / docs/INSTALL.md.
+dependencies = ["pyjab>=1.1.7"]
+
+[project.urls]
+Homepage = "https://github.com/dc995/swing-jab-tester"
+
+[project.scripts]
+swing-tester = "swing_tester.cli:main"
+
+[tool.setuptools]
+packages = ["swing_tester"]

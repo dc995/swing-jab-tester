@@ -1,0 +1,5 @@
+# Runtime dependency for the Swing tester.
+#
+# pyjab is a Windows-only Java Access Bridge client. It is GPLv2-licensed — keep
+# that in mind when redistributing. It pulls in pywin32 + comtypes transitively.
+pyjab>=1.1.7

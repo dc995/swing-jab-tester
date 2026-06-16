@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Java build output (when testing sample apps)
+out/
+target/
+*.class
+
+# Editor / OS
+.idea/
+.vs/
+.vscode/
+*.iml
+Thumbs.db
+.DS_Store
