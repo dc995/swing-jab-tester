@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+# Build + import smoke check only.
+# The real JAB UI tests need a Windows desktop session, a running Swing app, and
+# the Java Access Bridge enabled — headless CI runners can't provide those.
+# Green here means "the package installs, imports, and byte-compiles", NOT
+# "the UI tests pass". Run the UI tests locally on Windows (see docs/USAGE.md).
+
+jobs:
+  smoke:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install package (resolves pyjab on Windows)
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e .
+
+      - name: Byte-compile (syntax check)
+        run: python -m compileall swing_tester
+
+      - name: Import public API
+        run: |
+          python -c "import swing_tester; print('swing_tester', swing_tester.__version__)"
+
+      - name: CLI entry point loads
+        run: swing-tester --help
